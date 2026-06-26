@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Qt / PySide
+*.qmlc
+*.jsc
+*.rcc
+*.qrc.dep
+
+
+# VS Code
+
+.vscode/
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+.env
+
+# Local Qt Creator files
+*.pro.user
+*.pro.user.*
